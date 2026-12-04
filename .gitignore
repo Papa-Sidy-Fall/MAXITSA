@@ -54,3 +54,10 @@ Thumbs.db
 # Configuration locale PHP
 php.ini
 .htaccess.local
+
+.env
+.env.*
+!.env.example
+!.env.exemple
+!.env.sample
+!.env.template
