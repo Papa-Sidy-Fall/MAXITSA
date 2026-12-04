@@ -1,0 +1,6 @@
+.env
+.env.*
+!.env.example
+!.env.exemple
+!.env.sample
+!.env.template
